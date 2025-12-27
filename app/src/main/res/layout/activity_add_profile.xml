@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="26dp"
+    app:cardCornerRadius="26dp"
+    app:cardElevation="18dp"
+    app:cardBackgroundColor="#EEF4FF"
+    tools:context=".AddProfileActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="24dp">
+
+        <!-- Profile Name -->
+        <EditText
+            android:id="@+id/profileNameEt"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="140dp"
+            android:hint="Enter Profile Name"
+            android:textColor="#1E3A8A"
+            android:textColorHint="#60A5FA"
+            android:textStyle="bold"
+            android:backgroundTint="#DBEAFE"
+            android:paddingVertical="12dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/profileEmailEt"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:hint="Enter Profile Email"
+            android:textColor="#1D4ED8"
+            android:textColorHint="#93C5FD"
+            android:backgroundTint="#E0E7FF"
+            android:paddingVertical="12dp"
+            app:layout_constraintTop_toBottomOf="@id/profileNameEt"
+            app:layout_constraintStart_toStartOf="@id/profileNameEt"
+            app:layout_constraintEnd_toEndOf="@id/profileNameEt" />
+
+        <!-- DOB -->
+        <EditText
+            android:id="@+id/profileDOBEt"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:hint="Enter Profile Date of Birth"
+            android:textColor="#1E40AF"
+            android:textColorHint="#60A5FA"
+            android:backgroundTint="#EFF6FF"
+            android:paddingVertical="12dp"
+            app:layout_constraintTop_toBottomOf="@id/profileEmailEt"
+            app:layout_constraintStart_toStartOf="@id/profileEmailEt"
+            app:layout_constraintEnd_toEndOf="@id/profileEmailEt" />
+
+        <!-- District -->
+        <EditText
+            android:id="@+id/profileDistrictEt"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:hint="Enter Profile District"
+            android:textColor="#1E3A8A"
+            android:textColorHint="#93C5FD"
+            android:backgroundTint="#DBEAFE"
+            android:paddingVertical="12dp"
+            app:layout_constraintTop_toBottomOf="@id/profileDOBEt"
+            app:layout_constraintStart_toStartOf="@id/profileDOBEt"
+            app:layout_constraintEnd_toEndOf="@id/profileDOBEt" />
+
+        <!-- Mobile -->
+        <EditText
+            android:id="@+id/profilemobileEt"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:hint="Enter Profile Mobile"
+            android:textColor="#1D4ED8"
+            android:textColorHint="#60A5FA"
+            android:backgroundTint="#E0E7FF"
+            android:paddingVertical="12dp"
+            app:layout_constraintTop_toBottomOf="@id/profileDistrictEt"
+            app:layout_constraintStart_toStartOf="@id/profileDistrictEt"
+            app:layout_constraintEnd_toEndOf="@id/profileDistrictEt" />
+
+        <!-- Button -->
+        <Button
+            android:id="@+id/addBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="54dp"
+            android:layout_marginTop="60dp"
+            android:text="ADD PROFILE"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:letterSpacing="0.06"
+            android:backgroundTint="#1E40AF"
+            android:elevation="8dp"
+            app:layout_constraintTop_toBottomOf="@id/profilemobileEt"
+            app:layout_constraintStart_toStartOf="@id/profilemobileEt"
+            app:layout_constraintEnd_toEndOf="@id/profilemobileEt" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>
